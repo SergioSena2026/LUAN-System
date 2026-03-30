@@ -1,0 +1,15 @@
+package com.drboard.luan_gestor_tickets.modelo;
+
+public enum EstadoTicket {
+    ASIGNADO,
+    EN_DIAGNOSTICO,
+    DIAGNOSTICO_COMPLETADO,
+    PENDIENTE_PRESUPUESTO,
+    PRESUPUESTO_APROBADO,
+    PRESUPUESTO_RECHAZADO,
+    EN_REPARACION,
+    EN_PRUEBAS,
+    LISTO_PARA_RECOGER,
+    ENTREGADO,
+    CANCELADO
+}
